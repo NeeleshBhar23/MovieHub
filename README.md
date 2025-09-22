@@ -1,7 +1,7 @@
 MovieHub - Recommendation Board
 A full-stack web application where users can suggest, vote on, and discuss their favorite movies. This project was built as a full-stack intern assignment.
 
-➡️ Live Demo Link Here sostituire con il proprio link Vercel.
+➡️ https://movie-hub-mocha.vercel.app/ sostituire con il proprio link Vercel.
 
 Features
 User Authentication: Secure user registration and login using JWT.
@@ -93,8 +93,8 @@ Git
 1. Clone the Repository
 Bash
 
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone (https://github.com/NeeleshBhar23/MovieHub.git)
+cd MovieHub
 2. Backend Setup
 Bash
 
@@ -109,8 +109,8 @@ touch .env
 Your backend/.env file should look like this:
 
 PORT=5001
-MONGODB_URI="your_mongodb_connection_string_here"
-JWT_SECRET="your_strong_jwt_secret_here"
+MONGODB_URI="mongodb+srv://bhargavaneelesh99_db_user:tf00LZQMHyUcf31p@moviehub-cluster.sujcihg.mongodb.net/?retryWrites=true&w=majority&appName=MovieHub-cluster"
+JWT_SECRET="735683a9d5babed434af77dbcfd717ad83dc188cebdf8d8a33fe9841d1b751324278eb28eb9058d5398d23f8558b8fbeadb5ecb930585a39f939b11dbea76b25"
 Bash
 
 # Start the backend server
@@ -126,7 +126,7 @@ npm install
 
 # Create a .env file
 touch .env
-Your frontend/.env file should look like this:
+
 
 REACT_APP_API_URL=http://localhost:5001/api
 Bash
